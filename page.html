@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="images.png">
+    <title>หน้าหลัก - ระบบจัดการข้อมูล🍆🤰💦</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="dashboard-body">
+
+    <aside class="sidebar">
+        <div class="sidebar-brand">
+            <h3>My System🍆🤰💦</h3>
+        </div>
+        <nav class="sidebar-menu">
+            <a href="#" class="menu-item active">📊 หน้าแรก / แดชบอร์ด👽👽🐽</a>
+            <a href="#" class="menu-item">👤 ข้อมูลส่วนตัว👽👽🐽</a>
+            <a href="#" class="menu-item">📁 จัดการไฟล์ เอกสาร👽👽🐽</a>
+            <a href="#" class="menu-item">⚙️ ตั้งค่าระบบ👽👽🐽</a>
+        </nav>
+        <div class="sidebar-footer">
+            <button id="btnLogout" class="btn-logout">➡️ ออกจากระบบ🐽</button>
+        </div>
+    </aside>
+
+    
+    <div class="main-wrapper">
+        <!-- แถบด้านบน (Navbar) -->
+        <header class="navbar">
+            <div class="nav-title">ระบบจัดการข้อมูลหลังบ้าน🍆🤰💦</div>
+            <div class="nav-user">
+                <span>ยินดีต้อนรับ, <strong id="userDisplay">ผู้ใช้งาน🍆🤰💦</strong></span>
+            </div>
+        </header>
+
+        <!-- เนื้อหาภายในหน้าหลัก -->
+        <main class="content-body">
+            <div class="welcome-card">
+                <h1>ยินดีต้อนรับเข้าสู่ระบบอย่างเป็นทางการ 🎁🎉🤰</h1>
+                <p>นี่คือหน้าหลักของคุณ คุณสามารถจัดการข้อมูล ตรวจสอบสถิติ และตั้งค่าต่างๆ ได้จากเมนูด้านซ้ายมือ</p>
+            </div>
+
+            <!-- กล่องแสดงสถิติย่อ (Cards) -->
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-title">ผู้เข้าชมวันนี้🍆🤰💦</div>
+                    <div class="stat-value">50,000,000 คน🍆🤰💦</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">ยอดขายเดือนนี้🍆🤰💦</div>
+                    <div class="stat-value">฿45,000🍆🤰💦</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-title">งานที่ค้างอยู่🍆🤰💦</div>
+                    <div class="stat-value text-warning">5 รายการ🍆 🤰              💦</div>
+                </div>
+            </div>
+        </main>
+    </div>
+    <audio id="bgm" src="Dominic Fike Babydoll Lyrics.mp3" preload="auto" loop></audio>
+    <div class="music-controls" id="musicPlayer">
+            <span class="music-icon">🎵</span>
+            <span class="song-title">Dominic Fike - Babydoll (Lyrics)</span>
+            <button id="playBtn" class="play-button">▶️ เล่นเพลง</button>
+            <button id="muteBtn" class="mute-button">🔇 ปิดเสียง</button>
+    </div>
+    <div class="side-deco deco-left" id="decoLeft">🐽🐷</div>
+    <div class="side-deco deco-right" id="decoRight">🐽🐷</div>
+
+    <script>
+        // ดึงชื่อผู้ใช้ที่บันทึกไว้ตอนล็อกอินมาแสดง
+        const savedUser = localStorage.getItem('loginUser') || 'ผู้ใช้งาน';
+        document.getElementById('userDisplay').textContent = savedUser;
+
+        // ระบบกดออกจากระบบ
+        document.getElementById('btnLogout').addEventListener('click', function() {
+            localStorage.removeItem('loginUser'); // ลบข้อมูลการล็อกอิน
+            window.location.href = 'index.html'; // เด้งกลับไปหน้าล็อกอิน
+        });
+    </script>
+     <script src="script.js"></script>
+</body>
+</html>
